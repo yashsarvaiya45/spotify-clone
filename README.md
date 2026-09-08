@@ -18,4 +18,4 @@ A responsive Spotify clone built using HTML and CSS.
 
 ## Author
 
-Yash Sarvaiya
+Yash Sarvaiya.
